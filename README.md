@@ -1,6 +1,6 @@
 # Code for reproducing the analyses of the PDX metabolomics atlas
 
-This repository holds the code of the paper **A metabolomic atlas of patient-derived xenografts reveals shared and distinct metabolic phenotypes across cancer types**.
+This repository holds the code of the paper **"A metabolomic atlas of patient-derived xenografts reveals shared and distinct metabolic phenotypes across cancer types"**.
 Analyses folder has three subfolders; each has its own `README.md` with the details.
 
 | Folder | What it is | Notebooks |
