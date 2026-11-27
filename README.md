@@ -51,16 +51,11 @@ project_data/
 Optional variables, each overriding one location: `PDX_STANDARDS_DIR`, `PDX_AUTH_LIB_ROOT`, `PDX_MS2_LIB_DIR`, `PDX_GEM_YML`, `PDX_IPSC_LIB_DIR`,
 `THERMO_RAW_FILE_PARSER`, `MONO_PATH`. In `src_MT`, `python check_paths.py` prints which folders were found and which are missing.
 
-**Note on the SM cohort.** `src_SM/pdx_pipeline_config.py` writes to `<PROJECT>/SM_Oct2026_PDX_analysis/`, while `src_atlas` reads `<PROJECT>/analysis/analysis_SM/`.
-After running the SM notebooks, move or link that folder to `analysis/analysis_SM`, or change `COHORTS["SM"]["outputs"]` in `src_atlas/atlas_config.py`.
-
 ## Software
 - Python 3.9.6 with the packages in `requirements.txt` (`pip install -r requirements.txt`).
 - The `asari` command-line tool (installed with `asari-metabolomics`).
 - Mono and ThermoRawFileParser v1.7.4, only if `.raw` files must be converted to mzML.
 - Figures use Arial if it is installed; otherwise a substitute font is used and `src_atlas/atlas_viz.py` prints a warning.
-
-Paths inside saved notebook outputs were replaced by placeholders such as `<PROJECT_ROOT>` and `<STANDARDS_DIR>`.
 
 ## License and citation
 **[TODO: add a `LICENSE` file before making the repository public, and citation information.]**
