@@ -28,9 +28,9 @@ The first run of `src_atlas/04_fig4_glioblastoma.ipynb` is long (permutation tes
 ## Data
 The mzML files, the pipeline outputs (`analysis/`) and the spectral libraries are not in this repository.
 
-**Raw and processed data: [mzmL: 0.5281/zenodo.25540717; processed data: 0.5281/zenodo.25546460].**
+**Raw and processed data**
 
-External resources: authentic standard library (v3), MS/MS libraries (MS-DIAL VS19, MoNA), Human-GEM v2.1.1 (`Human-GEM.yml`, `metabolites.tsv`),
+The raw and processed data is available at Zedono: mzmL: 0.5281/zenodo.25540717; processed data: 0.5281/zenodo.25546460. External resources: authentic standard library (v3), MS/MS libraries (MS-DIAL VS19, MoNA), Human-GEM v2.1.1 (`Human-GEM.yml`, `metabolites.tsv`),
 RefMet table, the iPSC atlas MS/MS library, ArrayExpress E-MTAB-9153 / E-MTAB-9204, and the published supplementary tables listed in `src_atlas/README.md`.
 
 ## Where the code looks for files
