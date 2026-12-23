@@ -58,4 +58,4 @@ Optional variables, each overriding one location: `PDX_STANDARDS_DIR`, `PDX_AUTH
 - Figures use Arial if it is installed; otherwise a substitute font is used and `src_atlas/atlas_viz.py` prints a warning.
 
 ## License and citation
-**[TODO: add a `LICENSE` file before making the repository public, and citation information.]**
+To come.
