@@ -26,11 +26,11 @@ Run order: the pipeline of each cohort (`01` -> `10`), then `src_atlas` (noteboo
 The first run of `src_atlas/04_fig4_glioblastoma.ipynb` is long (permutation tests and mummichog runs); `run_figure_stack.py --timeout 7200` allows more time per cell.
 
 ## Data
-The raw `.raw` files, mzML files, the pipeline outputs (`analysis/`) and the spectral libraries are not in this repository.
+The mzML files, the pipeline outputs (`analysis/`) and the spectral libraries are not in this repository.
 
-**Raw and processed data: [TODO: repository name, accession / DOI].**
+**Raw and processed data: [mzmL: 0.5281/zenodo.25540717; processed data: 0.5281/zenodo.25546460].**
 
-External resources needed (download them yourself): authentic standard library (v3), MS/MS libraries (MS-DIAL VS19, MoNA), Human-GEM v2.1.1 (`Human-GEM.yml`, `metabolites.tsv`),
+External resources: authentic standard library (v3), MS/MS libraries (MS-DIAL VS19, MoNA), Human-GEM v2.1.1 (`Human-GEM.yml`, `metabolites.tsv`),
 RefMet table, the iPSC atlas MS/MS library, ArrayExpress E-MTAB-9153 / E-MTAB-9204, and the published supplementary tables listed in `src_atlas/README.md`.
 
 ## Where the code looks for files
